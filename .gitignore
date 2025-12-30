@@ -1,0 +1,51 @@
+# Report - Không push báo cáo
+CHUONG_1_GIOI_THIEU_BAI_TOAN.md
+
+# Python
+myenv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Dataset - RẤT LỚNG (hàng GB)
+train/
+test/
+
+# Model files - Lớn (hàng trăm MB)
+dog_breed_classifier.h5
+tfjs_graph_model/
+tfjs_graph_model_v2/
+tfjs_model_final/
+tfjs_model_output/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter
+.ipynb_checkpoints/
